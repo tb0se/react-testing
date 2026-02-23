@@ -1,5 +1,16 @@
+// This file is executed before each test file
+
 import '@testing-library/jest-dom/vitest';
 import ResizeObserver from 'resize-observer-polyfill';
+import {server} from './mocks/server';
+
+// Start the server to listen to requests
+beforeAll(() => server.listen());
+
+// Reset handlers so each test runs in a clean state
+afterEach(() => server.resetHandlers());
+
+afterAll(() => server.close());
 
 global.ResizeObserver = ResizeObserver;
 

@@ -1,8 +1,8 @@
-import ToastDemo from "../components/ToastDemo";
+import BrowseProducts from "./BrowseProductsPage";
 
 const PlaygroundPage = () => {
 
-   return (<><ToastDemo/> </>)
+   return (<><BrowseProducts /> </>)
 };
 
 export default PlaygroundPage;
