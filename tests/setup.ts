@@ -2,7 +2,7 @@
 
 import '@testing-library/jest-dom/vitest';
 import ResizeObserver from 'resize-observer-polyfill';
-import {server} from './mocks/server';
+import { server } from './mocks/server';
 
 // Start the server to listen to requests
 beforeAll(() => server.listen());
@@ -11,6 +11,8 @@ beforeAll(() => server.listen());
 afterEach(() => server.resetHandlers());
 
 afterAll(() => server.close());
+
+vi.mock('@auth0/auth0-react');
 
 global.ResizeObserver = ResizeObserver;
 
